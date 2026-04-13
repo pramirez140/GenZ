@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * MainDecl — the program entry point.

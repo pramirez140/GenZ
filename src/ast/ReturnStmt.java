@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * ReturnStmt — a return statement (micdrop).

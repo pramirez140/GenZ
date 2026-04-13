@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * Param — a function parameter.

@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * TypeSpec — represents a type specifier in the GenZ language.

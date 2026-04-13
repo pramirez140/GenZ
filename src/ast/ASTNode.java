@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * ASTNode — abstract base class for all Abstract Syntax Tree nodes.

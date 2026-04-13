@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * Stmt — abstract base class for all statement nodes in the AST.

@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * ImportDecl — an import statement (inject).

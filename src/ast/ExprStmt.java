@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * ExprStmt — an expression used as a statement.

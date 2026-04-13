@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * WhileStmt — a while loop (takeas).

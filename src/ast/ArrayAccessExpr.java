@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * ArrayAccessExpr — indexing into a catalog (array).

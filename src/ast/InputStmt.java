@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * InputStmt — input statement (listenclosely).

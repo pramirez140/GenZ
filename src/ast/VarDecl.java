@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * VarDecl — a variable declaration.

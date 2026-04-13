@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * ConstDecl — a constant declaration (always has an initializer).

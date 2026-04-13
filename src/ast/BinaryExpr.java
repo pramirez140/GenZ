@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * BinaryExpr — an expression with two operands and an operator.

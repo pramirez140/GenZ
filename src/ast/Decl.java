@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * Decl — abstract base class for all declaration nodes.

@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * IfStmt — conditional branching (hearmeout / perhaps / nvm).

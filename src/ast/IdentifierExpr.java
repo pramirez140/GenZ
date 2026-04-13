@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * IdentifierExpr — a reference to a named variable or parameter.

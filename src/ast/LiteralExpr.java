@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * LiteralExpr — a constant value written directly in source code.

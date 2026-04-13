@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * DoWhileStmt — a do-while loop (post_once ... keep_it_going).

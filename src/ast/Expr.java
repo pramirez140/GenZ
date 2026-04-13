@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * Expr — abstract base class for all expression nodes in the AST.

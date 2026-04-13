@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * ForStmt — a for loop (far).

@@ -1,4 +1,3 @@
-package ast;
 
 /**
  * BreakStmt — exits the nearest enclosing loop or switch (ragequit).
