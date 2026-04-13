@@ -45,5 +45,12 @@ public class Main {
         Parser parser = new Parser(tokens);
         ParseTree parseTree = parser.parse();
         parseTree.print();
+
+        // ── Phase 3: CST → AST Transformation ──────────────
+        // Strip punctuation and wrapper nodes, producing a clean AST.
+        System.out.println();
+        ASTBuilder builder = new ASTBuilder();
+        ASTProgram ast = builder.build(parseTree);
+        new ASTPrinter().print(ast);
     }
 }
